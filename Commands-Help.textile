@@ -3,7 +3,7 @@ Here's a basic list of commands for ya! These commands are subject to change and
 
 
 ***
-Main Commands
+*Main commands*
        info - perm 1 - displays info about the bot
        uptime - perm 1 - displays the uptime
        notes - perm 1 - displays the most recent notes
@@ -11,7 +11,11 @@ Main Commands
               using this command again removes the privacy
        allow - perm 9 - allows certain settings
        disallow - perm 9 - disallows certain settings
-Basic commands
+
+
+***
+
+*Basic commands*
        joke - perm 1 - tells a crappy joke
        help - perm 1 - takes you to this page
        bans - perm 1 - displays a list of current bans
@@ -35,7 +39,11 @@ Basic commands
               !prune would prune for the last 30 days, alternatively, you can provide a number of days
        ban - perm 8 - bans the user
        unban - perm 8 - unbans the user
-Money commands
+
+
+***
+
+*Money commands*
        givemoney - perm 1 - gives x user x amount of money
               usage - !givemoney user amount_of_money
        allmoney - perm 1 - shows a list of all users in the server and their balance
@@ -53,14 +61,22 @@ Money commands
               extrarafflecost changes the cost of an extra raffle ticket
               bankrobfee changes the cost of robbing a bank
               lootboxfee changes the cost of opening a lootbox
-Music commands
+
+
+***
+
+*Music commands*
        join - perm 1 - bot joins the user's voice channel
        leave - perm 1 - bot leaves their voice channel
        play - perm 1 - bot plays the defined youtube url
        pause - perm 1 - pauses the current song
        resume - perm 1 - resumes the current song
        stop - perm 1 - stops the current song
-Raffle commands
+
+
+***
+
+*Raffle commands*
        raffle - perm 1 - displays information about the current raffle
        joinraffle - perm defined - joins the raffle
               extra entries can be purchased
@@ -69,8 +85,13 @@ Raffle commands
                      a raffle would run for 30 hours and the prize/reasoning would be raffle testing!
        raffleperm - perm 8 - sets the raffle joining permission levels (1 being the lowest, 9 being the highest)
        cancelraffle - perm 8 - cancels the current raffle
-Role commands
+
+
+***
+
+*Role commands*
        ranked/pvp/fp/ops/heals/tank/damage - perm 1 - adds the defined role to the user
        addrole - perm 5 - adds the defined role to the user 
               usage - !addrole user role
 
+ 
