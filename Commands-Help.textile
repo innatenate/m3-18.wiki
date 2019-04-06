@@ -22,7 +22,7 @@ Here's a basic list of commands for ya! These commands are subject to change and
        invite - perm 1 - makes an infinite invite for your server
        bug - perm 1 - reports a bug to the bot's creator
               usage - !bug the command !bug doesn't seem to be working properly
-              what i see - time_and_date: your_name: the command !bug doesn't seem to be working properly
+              what I see - time_and_date: your_name: the command !bug doesn't seem to be working properly
        perm - perm 1 - displays your permission level
               usable on other users
        flipcoin - perm 1 - flips a coin
@@ -51,7 +51,7 @@ Here's a basic list of commands for ya! These commands are subject to change and
        robbank - perm 3 - begins a game in which you rob a bank
               time limit - only usable every 2 minutes
               cost - costs a defined amount of money
-       lootbox - perm 4 - open a lootbox for a chance to win great prizes
+       lootbox - perm 4 - open a loot box for a chance to win great prizes
               cost - costs a defined amount of money 
        addmoney / submoney - perm 7 - adds/subtracts a certain amount of money from a member
               usage - !addmoney @nate 1000
@@ -60,7 +60,7 @@ Here's a basic list of commands for ya! These commands are subject to change and
               moneypermessage is the amount of money rewarded to a user for their message
               extrarafflecost changes the cost of an extra raffle ticket
               bankrobfee changes the cost of robbing a bank
-              lootboxfee changes the cost of opening a lootbox
+              lootboxfee changes the cost of opening a loot box
 
 
 ***
@@ -93,5 +93,19 @@ Here's a basic list of commands for ya! These commands are subject to change and
        ranked/pvp/fp/ops/heals/tank/damage - perm 1 - adds the defined role to the user
        addrole - perm 5 - adds the defined role to the user 
               usage - !addrole user role
+
+***
+
+*Level commands*
+       level - perm 1 - displays the user's level and xp
+              you can also use this on other users
+              usage - !level or !level Nate
+       alllevels - perm 1 - displays all of the member's levels
+       addxp - perm 5 - adds x xp (default is 5) to the defined user
+              usage - !addxp user xp
+       subxp - perm 5 - subtracts x xp (default is 5) from the user
+       addlevel - perm 7 - adds x levels (default is 1) to the user
+       sublevel - perm 7 - subs x levels (default is 1) from the user
+
 
  
