@@ -1,0 +1,2 @@
+Ranking is simple. The more active you are, the higher chance you have of ranking. Discord is the best way to track your progression and you have a higher chance of ranking with discord. 
+For each rank that you achieve, rewards are earned. These rewards are sent through in-game mail and take an hour to fully process. There's no automated system for this, so it's mostly at an officer's/guild-master's earliest convenience. 
